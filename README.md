@@ -1,5 +1,5 @@
-# AI510 — mappe e schemi animati
+# AI510 — mappa e schemi animati
 
-Repository per le mappe interattive e gli schemi animati (HTML) del corso **AI510**.
+Corso **AI510** (Serving Models at Scale con Red Hat AI Enterprise): una mappa interattiva (9 capitoli, 27 scene) e 27 schemi animati, solo HTML.
 
-Al momento vuota: il materiale verrà aggiunto qui. Solo file HTML, nessun manuale o materiale ufficiale Red Hat.
+Pubblicati su GitHub Pages: https://federicovolpe.github.io/ai510-slide/
